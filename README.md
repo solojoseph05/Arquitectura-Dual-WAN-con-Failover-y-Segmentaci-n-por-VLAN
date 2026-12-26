@@ -1,0 +1,1 @@
+# Arquitectura-Dual-WAN-con-Failover-y-Segmentaci-n-por-VLAN
